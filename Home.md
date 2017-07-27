@@ -1,1 +1,2 @@
-Welcome to the agollo wiki!
+Introduction
+-------------------
