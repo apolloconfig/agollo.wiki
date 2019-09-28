@@ -6,4 +6,4 @@ Introduction
 
 Thanks
 -------------------
-在开发过程中感谢 @lepdou 支持
+在开发过程中感谢 [@张乐](https://github.com/lepdou) [@宋顺](https://github.com/nobodyiam) 支持
