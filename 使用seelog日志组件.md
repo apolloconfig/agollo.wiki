@@ -59,6 +59,6 @@ func initSeeLog(configPath string) LoggerInterface {
 ```go
 func main() {
          loggerInterface:=initSeeLog("seelog.xml")
-	 go agollo.StartWithLogger(loggerInterface)
+	 agollo.StartWithLogger(loggerInterface)
 }
 ```
