@@ -2,6 +2,18 @@
 
 从v1.8.0+开始因开源协议原因去除seelog，改为自定义日志组件，如还想使用seelog查看日志请参考以下实现方式
 
+## 引入seelog组件
+
+```shell
+gopm get github.com/cihub/seelog -v -g
+```
+
+或者
+
+```shell
+go get -u github.com/cihub/seelog
+```
+
 ## 添加seelog.xml
 
 将seelog.xml放置到项目根目录下
