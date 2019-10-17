@@ -1,23 +1,29 @@
+- 根据namespace获取配置
+
+```golang
+config := agollo.GetConfig(namespace)
+```
+
 - String
   
-```
-agollo.GetStringValue(Key,DefaultValue)
+```golang
+config.GetStringValue(Key,DefaultValue)
 ```
 
 - Int
   
-```
-agollo.GetIntValue(Key,DefaultValue)
+```golang
+config.GetIntValue(Key,DefaultValue)
 ```
 
 - Float
   
-```
-agollo.GetFloatValue(Key,DefaultValue)
+```golang
+config.GetFloatValue(Key,DefaultValue)
 ```
 
 - Bool
   
-```
-agollo.GetBoolValue(Key,DefaultValue)
+```golang
+config.GetBoolValue(Key,DefaultValue)
 ```
