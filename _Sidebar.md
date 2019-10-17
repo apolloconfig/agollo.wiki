@@ -1,6 +1,6 @@
 设计文档
 
-*[设计文档](https://github.com/zouyx/agollo/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3)
+* [设计文档](https://github.com/zouyx/agollo/wiki/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3)
 
 开发文档
 
