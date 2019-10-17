@@ -4,10 +4,12 @@
 
 开发文档
 
+* [agollo开发文档](https://github.com/zouyx/agollo/wiki/%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
+
 基本使用
 
 
-* [使用指南](https://github.com/zouyx/agollo/wiki/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)、
+* [使用指南](https://github.com/zouyx/agollo/wiki/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 * [使用seelog日志组件](https://github.com/zouyx/agollo/wiki/%E4%BD%BF%E7%94%A8seelog%E6%97%A5%E5%BF%97%E7%BB%84%E4%BB%B6)
 
 高级使用
