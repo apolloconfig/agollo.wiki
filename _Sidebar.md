@@ -17,4 +17,5 @@
 高级使用
 
 * [自定义日志组件](https://github.com/zouyx/agollo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%97%A5%E5%BF%97%E7%BB%84%E4%BB%B6)
+* [自定义缓存组件](https://github.com/zouyx/agollo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BC%93%E5%AD%98%E7%BB%84%E4%BB%B6)
 
