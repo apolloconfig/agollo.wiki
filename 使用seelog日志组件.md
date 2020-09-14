@@ -52,13 +52,17 @@ func initSeeLog(configPath string) LoggerInterface {
 
 	return logger
 }
+
+type DefaultLogger struct {
+	log seelog.LoggerInterface
+}
 ```
 
 ## 运行
 
 ```go
 func main() {
-         loggerInterface:=initSeeLog("seelog.xml")
-	 agollo.SetLogger(loggerInterface)
+        loggerInterface:=initSeeLog("seelog.xml")
+	agollo.SetLogger(&DefaultLogger{loggerInterface})
 }
 ```
