@@ -1,29 +1,34 @@
-- 根据namespace获取配置
+## 启动方式
+
+https://github.com/zouyx/agollo/wiki/%E5%90%AF%E5%8A%A8%E6%96%B9%E5%BC%8F
+
+## 根据 namespace 获取配置
 
 ```golang
-config := agollo.GetConfig(namespace)
+config := client.GetConfig(namespace)
 ```
 
+## 根据默认 namespace 获取配置
 - String
   
 ```golang
-config.GetStringValue(Key,DefaultValue)
+client.GetStringValue(Key,DefaultValue)
 ```
 
 - Int
   
 ```golang
-config.GetIntValue(Key,DefaultValue)
+client.GetIntValue(Key,DefaultValue)
 ```
 
 - Float
   
 ```golang
-config.GetFloatValue(Key,DefaultValue)
+client.GetFloatValue(Key,DefaultValue)
 ```
 
 - Bool
   
 ```golang
-config.GetBoolValue(Key,DefaultValue)
+client.GetBoolValue(Key,DefaultValue)
 ```
