@@ -37,7 +37,7 @@ go get -u github.com/cihub/seelog
 
 使用以下代码初始化seelog组件
 
-```
+```golang
 func initSeeLog(configPath string) LoggerInterface {
 	logger, err := seelog.LoggerFromConfigAsFile(configPath)
 
@@ -55,6 +55,33 @@ func initSeeLog(configPath string) LoggerInterface {
 
 type DefaultLogger struct {
 	log seelog.LoggerInterface
+}
+
+func (this *DefaultLogger) Debugf(format string, params ...interface{}) {
+	this.Debug(format, params)
+}
+
+func (this *DefaultLogger) Infof(format string, params ...interface{}) {
+	this.Debug(format, params)
+}
+
+func (this *DefaultLogger) Warnf(format string, params ...interface{}) {
+	this.Debug(format, params)
+}
+
+func (this *DefaultLogger) Errorf(format string, params ...interface{}) {
+	this.Debug(format, params)
+}
+
+func (this *DefaultLogger) Debug(v ...interface{}) {
+	this.log.Debug(v)
+}
+func (this *DefaultLogger) Info(v ...interface{}) {
+	this.Debug(v)
+}
+
+func (this *DefaultLogger) Warn(v ...interface{}) {
+	this.Debug(v)
 }
 ```
 
